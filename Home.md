@@ -1,5 +1,27 @@
 Welcome to the PassApplication wiki!
 
+# Setup `.password-store` folder
+
+In the fisrt lunch, the app will check if the folder `.password-store` inside your `$HOME` was created or not otherwise you will receive a failure when you will open `PassApplication`.
+
+> If you are a `pass` cli user and you setup the default folder `$HOME/.password-store` all will be fine.
+
+To avoid this issue, create a new `.password-store` folder on `$HOME` path
+
+```bash
+mkdir -p $HOME/.password-store
+```
+
+## Change the default folder
+
+On `PassApplication` you can use an other path to store your password.
+
+```bash
+defaults write com.intech-consulting.PassApplication password_folder -string $HOME/Developer/personel/github/password-store
+```
+
+> ⚠️ You need restart `PassApplication` to change will be effective.
+
 # Setup PGP keys
 
 ## Create a PGP key
