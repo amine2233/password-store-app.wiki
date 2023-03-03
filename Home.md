@@ -24,6 +24,8 @@ defaults write com.intech-consulting.PassApplication password_folder -string $HO
 
 # Setup PGP keys
 
+> ⚠️ If you are not using the PGP mecanism to crypt you password, the application will not work. 
+
 ## Create a PGP key
 
 > If you already have a pgp key you can go on next section
