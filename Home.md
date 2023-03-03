@@ -2,9 +2,9 @@ Welcome to the PassApplication wiki!
 
 # Setup `.password-store` folder
 
-In the fisrt lunch, the app will check if the folder `.password-store` inside your `$HOME` was created or not otherwise you will receive a failure when you will open `PassApplication`.
+At the first lunch, the app will check if the folder `.password-store` inside your `$HOME` was created or not otherwise you will receive a failure when you will open `PassApplication`.
 
-> If you are a `[pass](https://www.passwordstore.org/)` cli user and you setup the default folder `$HOME/.password-store` all will be fine.
+> If you are a `pass` [cli](https://www.passwordstore.org/) user and you setup the default folder on `$HOME/.password-store` all will be fine.
 
 To avoid this issue, create a new `.password-store` folder on `$HOME` path
 
